@@ -18,7 +18,7 @@ A curated list of open-source tools for note-taking, file management, task track
 | [**DevJournal**](https://github.com/alistairholmes/devjournal) | A journal for developers to jot down ideas, notes, to-dos, and bugs. | `Java` | `MIT` | 19 | — |
 | [**EarthViewer**](https://github.com/PDDStudio/earthview-android) | A wallpaper application and showcase for the `earthview-android` library. | `Java` | `Apache-2.0` | 136 | — |
 | [**EverMemo**](https://github.com/daimajia/EverMemo) | A fast and simple memo app for recording, organizing, and sharing notes. | `Java` | `MIT` | 798 | — |
-| [**Expanda**](https://github.com/diegomarzaa/expanda) | Offline text expansion with reusable snippets and dynamic templates, without Internet permission. | `Kotlin` | `GPL-3.0` | 56 | [GitHub Releases](https://github.com/diegomarzaa/expanda) |
+| [**Expanda**](https://github.com/diegomarzaa/expanda) | Offline text expansion with reusable snippets and dynamic templates, without Internet permission. | `Kotlin` | `GPL-3.0` | 57 | [GitHub Releases](https://github.com/diegomarzaa/expanda) |
 | [**Feedcut**](https://github.com/Yxonyx/feedcut) | Leaves Reels, Shorts and TikTok and takes the feed out of Facebook, with no internet permission. | `Kotlin` | `Apache-2.0` | 3 | [Releases](https://github.com/Yxonyx/feedcut) |
 | [**Gander**](https://github.com/mokshablr/gander) | Opens PDFs, Office documents, images, video, audio and Markdown on the device, with no permissions and no internet access. | `JavaScript` | `MIT` | 1.5k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.arjun.gander) |
 | [**Habitica**](https://github.com/HabitRPG/habitica-android) | A habit tracker that gamifies your goals, treating them like an RPG. | `Kotlin` | `GPL-3.0` | 1.8k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.habitrpg.android.habitica) |
@@ -71,7 +71,7 @@ A curated list of open-source tools for note-taking, file management, task track
 | [**Usugami**](https://github.com/Nath-Goa/usugami) | Turns photos, Word, PowerPoint and EPUB files into PDFs, and merges, splits, edits, signs, compresses and redacts PDFs offline, with no ads, tracking or uploads. | `Kotlin` | `GPL-3.0` | 24 | [GitHub Releases](https://github.com/Nath-Goa/usugami) |
 | [**VertiKin**](https://github.com/prabhakar267/vertikin) | A platform to automatically detect what a user might be interested in buying. | `Python` | `MIT` | 81 | — |
 | [**Voltip**](https://github.com/sunerpy/voltip) | Push-to-talk dictation that recognizes speech and cleans it up with an LLM, or pairs with a computer as its microphone and keyboard over an end-to-end encrypted relay. | `Rust` | `AGPL-3.0` | 145 | [GitHub Releases](https://github.com/sunerpy/voltip) |
-| [**VoxScribe**](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation) | Types what you say into any app from a floating button; Whisper speech recognition runs on the phone, so it works offline. | `Python` | `MIT` | 55 | [releases](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation) |
+| [**VoxScribe**](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation) | Types what you say into any app from a floating button; Whisper speech recognition runs on the phone, so it works offline. | `Python` | `MIT` | 56 | [releases](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation) |
 
 ---
 
