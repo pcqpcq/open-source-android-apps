@@ -25,6 +25,7 @@ A curated list of open-source applications for finance management, expense track
 | [**SumBuddy**](https://github.com/akhilux-design/sumbuddy) | A monthly spending tracker made for India that reads bank and UPI SMS on the phone and splits shared payments with friends. | `Kotlin` | `GPL-3.0` | 2 | [![Download](https://img.shields.io/badge/Download-Releases-blue)](https://github.com/akhilux-design/sumbuddy) |
 | [**Tally**](https://github.com/IamAndelib/Tally-android) | A pocket notebook for your money: one tap per expense, every account in its own currency, loans and lendings, fully offline with no internet permission. | `JavaScript` | `MIT` | 68 | [![F-Droid](https://f-droid.org/badge/get-it-on.svg)](https://f-droid.org/packages/app.tally.expenses) |
 | [**Tameki**](https://github.com/antomanc/tameki) | Offline expense and subscription tracker with savings suggestions, no account. | `Kotlin` | `GPL-3.0` | 2 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/antomanc/tameki) |
+| [**WalletQ**](https://github.com/Dr-SuBZeRo/WalletQ) | A free, privacy-focused offline-first Android finance app with multi-currency accounts, expense tracking, budgets, spending insights and encrypted backups. | `Kotlin` | `Apache-2.0` | 1 | [Releases](https://github.com/Dr-SuBZeRo/WalletQ/releases) |
 
 ---
 
