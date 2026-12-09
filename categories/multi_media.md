@@ -72,6 +72,7 @@ A curated list of open-source players, galleries, clients, and other multi-media
 | [**Spotifeur**](https://github.com/jean-voila/Spotifeur) | Android music player for Spotify, YouTube Music, and local files with shared search and playlists. | `Kotlin` | `GPL-3.0` | 129 | [Releases](https://github.com/jean-voila/Spotifeur) |
 | [**spydroid-ipcamera**](https://github.com/fyhertz/spydroid-ipcamera) | An app that streams your phone's camera and microphone to a browser or VLC. | `Java` | `GPL-3.0` | 2.0k | — |
 | [**StickerCamera**](https://github.com/Skykai521/StickerCamera) | A camera application that allows you to add stickers to your photos. | `Java` | `Apache-2.0` | 3.2k | — |
+| [**StreamsPlayer**](https://github.com/SerZhyAle/StreamsPlayer_Android) | Plays internet radio, live video and camera streams on your phone and watch, and broadcasts your microphone or camera live. | `Kotlin` | `MIT` | 0 | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.sza.streamsplayer) |
 | [**Telecine**](https://github.com/JakeWharton/Telecine) | A simple app for recording full-resolution video of your device's screen. | `Java` | `Apache-2.0` | 2.4k | — |
 | [**Timber**](https://github.com/naman14/Timber) | A beautiful, fully-featured Material Design music player. | `Java` | `GPL-3.0` | 7.0k | — |
 | [**Track My Shows**](https://github.com/chashmeetsingh/TrackMyShows) | A simple app for tracking your favorite TV shows. (Archived) | `Java` | `GPL-3.0` | 11 | — |
