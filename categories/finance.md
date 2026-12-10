@@ -7,7 +7,7 @@ A curated list of open-source applications for finance management, expense track
 | App Name | Description | Language | License | ⭐ Stars | Download |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | [**BeeCount**](https://github.com/TNT-Likely/BeeCount) | A privacy-first cross-platform expense tracker with self-hostable cloud sync (BeeCount Cloud, iCloud, Supabase, WebDAV, S3) and offline-first design. | `Dart` | Custom | 3.0k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.tntlikely.beecount) |
-| [**bitcoin-wallet**](https://github.com/schildbach/bitcoin-wallet) | A standalone Bitcoin Wallet app for Android with no centralized backend. | `Java` | `GPL-3.0` | 38 | — |
+| [**bitcoin-wallet**](https://github.com/schildbach/bitcoin-wallet) | A standalone Bitcoin Wallet app for Android with no centralized backend. | `Java` | `GPL-3.0` | 37 | — |
 | [**Bither**](https://github.com/bither/bither-android) | A simple and secure Bitcoin wallet for Android. | `Java` | `Apache-2.0` | 458 | — |
 | [**CoCoin**](https://github.com/Nightonke/CoCoin) | A multi-view accounting and expense tracking application. | `Java` | `Apache-2.0` | 2.8k | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/Nightonke/CoCoin) |
 | [**Coins**](https://github.com/soffes/coins-android) | A simple app to check the value of your Bitcoins. (Archived) | `Java` | `MIT` | 30 | — |
@@ -23,7 +23,7 @@ A curated list of open-source applications for finance management, expense track
 | [**PennyRush**](https://github.com/royalpinto007/PennyRush) | A private money hub for expenses, budgets, and spending insights; statements are parsed in memory and discarded. | `Kotlin` | `MIT` | 4 | — |
 | [**Simple Random Stock**](https://github.com/WillWcchan/Simple-Random-Stock) | An app that randomly selects a stock from the 3 major U.S. indexes. | `Java` | `MIT` | 8 | — |
 | [**SumBuddy**](https://github.com/akhilux-design/sumbuddy) | A monthly spending tracker made for India that reads bank and UPI SMS on the phone and splits shared payments with friends. | `Kotlin` | `GPL-3.0` | 2 | [![Download](https://img.shields.io/badge/Download-Releases-blue)](https://github.com/akhilux-design/sumbuddy) |
-| [**Tally**](https://github.com/IamAndelib/Tally-android) | A pocket notebook for your money: one tap per expense, every account in its own currency, loans and lendings, fully offline with no internet permission. | `JavaScript` | `MIT` | 72 | [![F-Droid](https://f-droid.org/badge/get-it-on.svg)](https://f-droid.org/packages/app.tally.expenses) |
+| [**Tally**](https://github.com/IamAndelib/Tally-android) | A pocket notebook for your money: one tap per expense, every account in its own currency, loans and lendings, fully offline with no internet permission. | `JavaScript` | `MIT` | 74 | [![F-Droid](https://f-droid.org/badge/get-it-on.svg)](https://f-droid.org/packages/app.tally.expenses) |
 | [**Tameki**](https://github.com/antomanc/tameki) | Offline expense and subscription tracker with savings suggestions, no account. | `Kotlin` | `GPL-3.0` | 2 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/antomanc/tameki) |
 | [**WalletQ**](https://github.com/Dr-SuBZeRo/WalletQ) | A free, privacy-focused offline-first Android finance app with multi-currency accounts, expense tracking, budgets, spending insights and encrypted backups. | `Kotlin` | `Apache-2.0` | 1 | [Releases](https://github.com/Dr-SuBZeRo/WalletQ) |
 
