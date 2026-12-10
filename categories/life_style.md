@@ -6,6 +6,7 @@ A curated list of open-source lifestyle, hobby, and utility apps for Android. Th
 
 | App Name | Description | Language | License | ⭐ Stars | Download |
 | :--- | :--- | :---: | :---: | :---: | :---: |
+| [**Annapurna**](https://github.com/ShashankS1011/Annapurna) | Offline-first family cookbook, 7-day meal planner, pantry-aware grocery list, and hands-free cooking assistant with inline YouTube/Instagram recipe import. | `Java` | `MIT` | 0 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/ShashankS1011/Annapurna/releases/latest) |
 | [**Banya**](https://github.com/forezp/banya) | A client for the Douban API with a UI inspired by NetEase Music. | `Java` | `Apache-2.0` | 927 | — |
 | [**Birday**](https://github.com/m-i-n-a-r/birday) | A beautiful and helpful birthday calendar and reminder app. | `Kotlin` | `GPL-3.0` | 1.2k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.minar.birday) [![F-Droid](https://f-droid.org/badge/get-it-on.svg)](https://f-droid.org/packages/com.minar.birday) |
 | [**COVID Diary**](https://github.com/apozas/contactdiary) | Helps you keep a private log of people you have recently been with. | `Kotlin` | `GPL-3.0` | 45 | — |
