@@ -74,6 +74,7 @@ A curated list of open-source tools for note-taking, file management, task track
 | [**VertiKin**](https://github.com/prabhakar267/vertikin) | A platform to automatically detect what a user might be interested in buying. | `Python` | `MIT` | 81 | — |
 | [**Voltip**](https://github.com/sunerpy/voltip) | Push-to-talk dictation that recognizes speech and cleans it up with an LLM, or pairs with a computer as its microphone and keyboard over an end-to-end encrypted relay. | `Rust` | `AGPL-3.0` | 159 | [GitHub Releases](https://github.com/sunerpy/voltip) |
 | [**VoxScribe**](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation) | Types what you say into any app from a floating button; Whisper speech recognition runs on the phone, so it works offline. | `Python` | `MIT` | 68 | [releases](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation) |
+| [**Vynote**](https://github.com/santiagofr1/Vynote) | Handwritten notes for tablets with a stylus, with PDF annotation and optional end-to-end encrypted sync with its Linux and Windows apps through your own Google Drive. | `Dart` | `GPL-3.0` | 0 | [![Download](https://img.shields.io/badge/Download-Releases-blue)](https://github.com/santiagofr1/Vynote/releases/latest) |
 
 ---
 
