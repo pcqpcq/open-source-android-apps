@@ -33,6 +33,7 @@ A curated list of open-source games for Android, perfect for developers and enth
 | [**newplanegame**](https://github.com/nuptboyzhb/newplanegame) | A simple airplane game for Android. | `Java` | Not specified | 93 | [![Download](https://img.shields.io/badge/Download-APK-blue)](http://www.wandoujia.com/apps/edu.njupt.zhb.planegame) |
 | [**Open Flood**](https://github.com/GunshipPenguin/open_flood) | A simple but challenging flood-fill puzzle game. | `Java` | `MIT` | 145 | — |
 | [**Pie Noon**](https://github.com/google/pienoon) | A multiplayer party game where you throw pies at your friends. | `C++` | `Apache-2.0` | 441 | — |
+| [**Pipo**](https://github.com/aspire488/Pipo) | An offline-first virtual pet: a little robot who lives on your phone, drawn entirely in Jetpack Compose Canvas, with no ads, analytics or account. | `Kotlin` | `MIT` | 4 | [Releases](https://github.com/aspire488/Pipo/releases) |
 | [**Pixel Dungeon**](https://github.com/watabou/pixel-dungeon) | A traditional roguelike game with charming pixel-art graphics. | `Java` | `GPL-3.0` | 4.0k | — |
 | [**PokerTH**](https://github.com/pokerth/pokerth) | A C++/Qt-based poker game for Texas hold 'em. | `C++` | `AGPL-3.0` | 717 | — |
 | [**Puzzle Games**](https://github.com/sidhant947/Puzzle) | A collection of 200+ minimalist puzzle games. | `Dart` | `GPL-3.0` | 298 | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.sidhant.puzzle) |
