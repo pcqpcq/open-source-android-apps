@@ -48,6 +48,7 @@ A curated list of open-source messengers, email clients, browsers, and other com
 | [**WiFi Walkie Talkie**](https://github.com/js-labs/WalkieTalkie) | Transmits audio over a local WiFi network, acting like a walkie-talkie. | `Java` | `Apache-2.0` | 164 | — |
 | [**Wire**](https://github.com/wireapp/wire-android) | A secure messenger offering end-to-end encrypted communication. | `Kotlin` | `GPL-3.0` | 262 | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.wire) |
 | [**Yaaic**](https://github.com/pocmo/Yaaic) | "Yet Another Android IRC Client" for connecting to IRC networks. (Archived) | `Java` | `GPL-3.0` | 337 | — |
+| [**yoio**](https://github.com/bitchballout/yoio-bot) | Brazilian rule-based chatbot (no AI/LLM) that chats, learns from conversation, and searches public sources; optional username/magic-link login, no ads. | `Java` | `MIT` | 0 | [Releases](https://github.com/bitchballout/yoio-bot/releases) |
 | [**Zulip**](https://github.com/zulip/zulip-android-legacy) | The official Android client for the powerful open-source group chat platform. | `Java` | `Apache-2.0` | 403 | — |
 
 ---
