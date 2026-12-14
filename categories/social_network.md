@@ -46,7 +46,7 @@ A curated list of open-source clients for social networks, forums, and content-s
 | [**Skooter**](https://github.com/prathmeshranaut/skooterapp) | A client for an anonymous social network. (Archived) | `Java` | `Apache-2.0` | 59 | — |
 | [**Talon for Twitter**](https://github.com/klinker24/talon-twitter-holo) | The fully open-source version of the popular Talon for Twitter app. | `Java` | `Apache-2.0` | 1.6k | — |
 | [**TEDxTehran**](https://github.com/TEDxTehran-Team/event-app-android) | The official event application for TEDxTehran. | `Kotlin` | `Apache-2.0` | 17 | — |
-| [**TikTok App Clone**](https://github.com/mcofie/Tik-Tok-App-Clone-Flutter) | A basic clone of the TikTok app, created using the Flutter framework. | `Dart` | `MIT` | 220 | — |
+| [**TikTok App Clone**](https://github.com/mcofie/Tik-Tok-App-Clone-Flutter) | A basic clone of the TikTok app, created using the Flutter framework. | `Dart` | `MIT` | 221 | — |
 | [**Tusky**](https://github.com/tuskyapp/Tusky) | A beautiful and feature-rich client for the decentralized social network Mastodon. | `Kotlin` | `GPL-3.0` | 2.6k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) |
 | [**Twiader**](https://github.com/jydimir/Twiader) | A Twitter client that can read tweets aloud. | `Java` | Not specified | 25 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/jydimir/Twiader/blob/master/release/app-release.apk?raw=true) |
 | [**Twidere**](https://github.com/TwidereProject/Twidere-Android) | A powerful, customizable, and material-designed Twitter client. | `Kotlin` | `GPL-3.0` | 2.7k | — |
