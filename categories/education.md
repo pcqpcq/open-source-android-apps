@@ -6,6 +6,7 @@ A curated list of open-source applications for learning, studying, and self-impr
 
 | App Name | Description | Language | License | ⭐ Stars | Download |
 | :--- | :--- | :---: | :---: | :---: | :---: |
+| [**8th Rank**](https://github.com/Abhiraj-Tulsyan/eighth-rank) | An offline chess trainer for students and teachers with lessons, puzzles, Stockfish games explained in plain words, and live classes. | `TypeScript` | `GPL-3.0` | 3 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/Abhiraj-Tulsyan/eighth-rank/releases/latest) |
 | [**AnkiDroid**](https://github.com/ankidroid/Anki-Android) | A powerful, intelligent flashcard app that uses spaced repetition. | `Kotlin` | `GPL-3.0` | 12.5k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.ichi2.anki) |
 | [**Awesome-Campus**](https://github.com/MummyDing/Awesome-Campus) | An Android app for students of Jiangxi Normal University. | `Java` | `GPL-3.0` | 122 | — |
 | [**Brainforest**](https://github.com/nicedreamzapp/brainforest-app) | An offline K-4 learning app with voiced lessons, reading and quests, no ads or accounts. | `JavaScript` | `MIT` | 0 | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.brainforest.app) |
