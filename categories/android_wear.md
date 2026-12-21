@@ -14,6 +14,7 @@ A curated list of open-source applications, watch faces, and operating systems f
 | [**Herold**](https://github.com/chackrahunter/herold) | Runs a Samsung Galaxy Watch from an iPhone with no Google account: ANCS notifications, health sensor readouts, an account-free app store and a watch face. | `Java` | `MIT` | 2 | — |
 | [**LapseFace**](https://github.com/matteolobello/lapseface) | A watch face that allows you to create time-lapses. (Archived) | `Java` | `Apache-2.0` | 7 | — |
 | [**LCARS Watchface**](https://github.com/llelectronics/lcars-v1-watchface-asteroidos) | A Star Trek LCARS-themed watch face specifically for AsteroidOS. | `QML` | `GPL-3.0` | 3 | — |
+| [**Norulab Pebble Collection**](https://github.com/Norulab/pebble-collection) | A collection of 15 Pebble watch faces written in C, each installable from Android as a separate PBW package. | `C` | `MIT` | 1 | [Pebble packages](https://github.com/Norulab/pebble-collection/releases/latest) |
 | [**Papier**](https://github.com/Norulab/pebble-papier) | A digital Pebble watch face with serif numerals and a date line, installable from Android. | `C` | `MIT` | 1 | [Pebble package](https://github.com/Norulab/pebble-papier) |
 | [**Tip Calculator**](https://github.com/mbcrump/FirstGoogleWearableApp) | A simple, voice-activated tip calculator for Wear OS. | `Java` | Not specified | 11 | — |
 | [**Wear for Swarm**](https://github.com/sealskej/wear-for-swarm) | A client for Swarm (Foursquare) on Wear OS. (Archived) | `Java` | `Apache-2.0` | 20 | — |
