@@ -1,4 +1,4 @@
-# Productivity Apps
+<img width="1229" height="845" alt="image" src="https://github.com/user-attachments/assets/27d90733-5a74-4092-a154-44319456b4e2" /># Productivity Apps
 
 A curated list of open-source tools for note-taking, file management, task tracking, and enhancing productivity on Android. The list is sorted alphabetically.
 
@@ -37,6 +37,7 @@ A curated list of open-source tools for note-taking, file management, task track
 | [**Loop Habit Tracker**](https://github.com/iSoron/uhabits) | An app to help you create and maintain good habits over time. | `Kotlin` | `GPL-3.0` | 10.5k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=org.isoron.uhabits) |
 | [**Lotti**](https://github.com/matthiasn/lotti) | A private logbook for tasks, time tracking, journaling and habits, with end-to-end encrypted sync. | `Dart` | `GPL-3.0` | 1.2k | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/matthiasn/lotti) |
 | [**MarkNote**](https://github.com/Shouheng88/MarkNote) | A Material Design Markdown note-taking application for Android. | `Java` | `AGPL-3.0` | 915 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://www.coolapk.com/apk/178276) |
+| [**Meishiire**](https://github.com/tzangzen/Meishiire) | Offline business card scanner and organizer with on-device OCR; no account, no ads. | `Kotlin` | `GPL-3.0` | 0 | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.tzangzen.meishiire) |
 | [**Memento**](https://github.com/yaa110/Memento) | A simple and elegant note-taking app. (Archived) | `Java` | Not specified | 258 | — |
 | [**Minimal-Todo**](https://github.com/avjinder/Minimal-Todo) | A fully Material Design To-Do app with just enough features to be useful. | `Java` | `MIT` | 2.2k | — |
 | [**Minitask**](https://github.com/luong-komorebi/Minitask) | A simple and lightweight to-do list and task management app. (Archived) | `Java` | `Apache-2.0` | 27 | — |
