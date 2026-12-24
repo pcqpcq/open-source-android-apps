@@ -1,4 +1,4 @@
-<img width="1229" height="845" alt="image" src="https://github.com/user-attachments/assets/27d90733-5a74-4092-a154-44319456b4e2" /># Productivity Apps
+# Productivity Apps
 
 A curated list of open-source tools for note-taking, file management, task tracking, and enhancing productivity on Android. The list is sorted alphabetically.
 
