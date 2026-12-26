@@ -105,6 +105,7 @@ A curated list of open-source players, galleries, clients, and other multi-media
 | [**VLC for Android**](https://github.com/videolan/vlc-android) | The official port of the versatile, open-source VLC media player. | `Kotlin` | `GPL-2.0` | 4.2k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=org.videolan.vlc) |
 | [**Waifu Deck**](https://github.com/fancydirty/waifu-deck) | An anime art collection app that unifies 10 image boards into one swipe deck, saves full-resolution originals locally, and syncs to your own encrypted cloud | `TypeScript` | `AGPL-3.0` | 34 | [![Download](https://img.shields.io/badge/Download-Releases-blue)](https://github.com/fancydirty/waifu-deck) |
 | [**XimalayaKotlin**](https://github.com/gs666/XimalayaKotlin) | An unofficial client for Ximalaya FM written entirely in Kotlin. (Archived) | `Kotlin` | `MIT` | 181 | — |
+| [**Yomu**](https://github.com/adxptived/yomu) | Local-first reader for books (EPUB, PDF, FB2, MOBI, DOCX), manga, light novels, and audiobooks with offline dictionaries, Mihon/LNReader plugins, and Audiobookshelf sync. | `Kotlin` | `Apache-2.0` | 4 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/adxptived/yomu/releases/latest) |
 
 ---
 
