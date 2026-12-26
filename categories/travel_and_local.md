@@ -35,4 +35,4 @@ A curated list of open-source applications for maps, navigation, public transpor
 ---
 
 ### How to Contribute
-Found an awesome open-source app that's missing? Feel free to **open an issue** or submit a **pull request** to | [**Wudi Zuanbao**](https://github.com/mavisoh/wudi-zuanbao) | A third-party Android client for Wuxing Zuanbao e-bikes with cloud and Bluetooth dual-channel control, battery, ride data and map location. | `Kotlin` | `MIT` | 0 | — |
+Found an awesome open-source app that's missing? Feel free to **open an issue** or submit a **pull request** to add it!
