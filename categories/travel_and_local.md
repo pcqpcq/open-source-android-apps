@@ -31,8 +31,7 @@ A curated list of open-source applications for maps, navigation, public transpor
 | [**Velorki**](https://github.com/orkitec/velorki) | A bike route planner and ride recorder that routes and navigates offline on OpenStreetMap data. | `Dart` | `AGPL-3.0` | 14 | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.orkitec.velorki) |
 |[**Wudi Zuanbao**](https://github.com/mavisoh/wudi-zuanbao)|A third-party Android client for Wuxing Zuanbao e-bikes with cloud and Bluetooth dual-channel control, battery, ride data and map location.| `Kotlin` | `MIT` | 0 | — |
 
-
 ---
 
 ### How to Contribute
-Found an awesome open-source app that's missing? Feel free to **open an issue** or submit a **pull request** to add it!
+- Found an awesome open-source app that's missing? Feel free to **open an issue** or submit a **pull request** to add it!
