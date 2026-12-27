@@ -16,6 +16,7 @@ A curated list of open-source tools for note-taking, file management, task track
 | [**Conquer**](https://github.com/hanks-zyh/Conquer) | A simple to-do list application based on Material Design. (Archived) | `Java` | `Apache-2.0` | 431 | — |
 | [**DeviceAnalyzer**](https://github.com/blurr-world/DeviceAnalyzer) | Provides detailed insights into your device's hardware specifications. | `Java` | `MIT` | 9 | — |
 | [**DevJournal**](https://github.com/alistairholmes/devjournal) | A journal for developers to jot down ideas, notes, to-dos, and bugs. | `Java` | `MIT` | 19 | — |
+| [**Duskwarden**](https://github.com/snoopyzak/duskwarden) | A dark fantasy daily planner with tasks, reminders, checklists, notes and a focus timer that works offline. | `JavaScript` | `MIT` | 1 | [Releases](https://github.com/snoopyzak/duskwarden/releases) |
 | [**EarthViewer**](https://github.com/PDDStudio/earthview-android) | A wallpaper application and showcase for the `earthview-android` library. | `Java` | `Apache-2.0` | 136 | — |
 | [**EverMemo**](https://github.com/daimajia/EverMemo) | A fast and simple memo app for recording, organizing, and sharing notes. | `Java` | `MIT` | 800 | — |
 | [**Expanda**](https://github.com/diegomarzaa/expanda) | Offline text expansion with reusable snippets and dynamic templates, without Internet permission. | `Kotlin` | `GPL-3.0` | 66 | [GitHub Releases](https://github.com/diegomarzaa/expanda) |
