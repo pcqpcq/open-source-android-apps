@@ -15,7 +15,7 @@ A curated list of open-source applications, watch faces, and operating systems f
 | [**LapseFace**](https://github.com/matteolobello/lapseface) | A watch face that allows you to create time-lapses. (Archived) | `Java` | `Apache-2.0` | 7 | — |
 | [**LCARS Watchface**](https://github.com/llelectronics/lcars-v1-watchface-asteroidos) | A Star Trek LCARS-themed watch face specifically for AsteroidOS. | `QML` | `GPL-3.0` | 3 | — |
 | [**Norulab Pebble Collection**](https://github.com/Norulab/pebble-collection) | A collection of 15 Pebble watch faces written in C, each installable from Android as a separate PBW package. | `C` | `MIT` | 1 | [Pebble packages](https://github.com/Norulab/pebble-collection/releases/latest) |
-| [**Papier**](https://github.com/Norulab/pebble-papier) | A digital Pebble watch face with serif numerals and a date line, installable from Android. | `C` | `MIT` | 1 | [Pebble package](https://github.com/Norulab/pebble-papier) |
+| [**Papier**](https://github.com/Norulab/pebble-papier) | A digital Pebble watch face with serif numerals and a date line, installable from Android. | `C` | `MIT` | 2 | [Pebble package](https://github.com/Norulab/pebble-papier) |
 | [**Tip Calculator**](https://github.com/mbcrump/FirstGoogleWearableApp) | A simple, voice-activated tip calculator for Wear OS. | `Java` | Not specified | 11 | — |
 | [**Wear for Swarm**](https://github.com/sealskej/wear-for-swarm) | A client for Swarm (Foursquare) on Wear OS. (Archived) | `Java` | `Apache-2.0` | 20 | — |
 | [**Wear Notify for Reddit**](https://github.com/emmaguy/wear-notify-for-reddit) | Get Reddit notifications directly on your Wear OS device. | `Java` | `Apache-2.0` | 49 | — |
