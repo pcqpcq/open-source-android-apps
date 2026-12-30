@@ -1,6 +1,6 @@
 # Multi-Media Apps
 
-A curated list of open-source players, galleries, clients, and other multi-media tools for Android. The list is sorted alphabetically.
+A curated list of open-source players, galleries, clients, and other multi-media tools for Android. The list is sorted alphabeticall.
 
 ---
 
