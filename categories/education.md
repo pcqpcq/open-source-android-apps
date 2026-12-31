@@ -32,7 +32,7 @@ A curated list of open-source applications for learning, studying, and self-impr
 | [**Umbrella**](https://github.com/securityfirst/Umbrella_android) | An app to learn about digital and physical security, from comms to kidnapping. | `Kotlin` | `GPL-3.0` | 302 | — |
 | [**Unisannio**](https://github.com/alter-ego/unisannio-reboot) | An app for students of the University of Sannio, Italy. | `Java` | `GPL-3.0` | 33 | — |
 | [**WaniKani for Android**](https://github.com/xiprox/WaniKani-for-Android) | An Android client for the popular kanji learning website wanikani.com. | `Java` | `GPL-3.0` | 508 | — |
-| [**Wondertrail**](https://github.com/theihtishaam/Wondertrail) | Offline games for practicing counting, spelling and handwriting on a shared Android device. | `HTML` | `MIT` | 1 | [Releases](https://github.com/theihtishaam/Wondertrail/releases) |
+| [**Wondertrail**](https://github.com/theihtishaam/Wondertrail) | Offline games for practicing counting, spelling and handwriting on a shared Android device. | `HTML` | `MIT` | 2 | [Releases](https://github.com/theihtishaam/Wondertrail) |
 
 <br>
 
